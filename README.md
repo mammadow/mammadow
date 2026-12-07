@@ -49,14 +49,14 @@ Also shipped with live demos: [mangala](https://github.com/mammadow/mangala) ([w
 
 | Period | Role / Competition | Outcome & Technical Scope |
 | :--- | :--- | :--- |
-| `2026–now` | **HAL Team Lead & Systems Engineer** · AzerOS | Leading hardware abstraction, driver integration, and embedded interfaces across a 30+ engineer Debian-based OS effort. |
-| `2026–now` | **Machine Learning Engineer** · [Chevir](https://chevirapp.com) | Built the signer-independent PyTorch-to-ONNX Web AzSL pipeline (43.9 GB AzSLD, 756-word continuous, 0.927 F1 / 0.105 WER) and 3,173-sign two-bone IK VRM avatar. |
-| `Nov 2026` | **Holberton School Azerbaijan** · ML Specialization | High Honour Diploma (99%), ID 12711; first Qarabağ University recipient on a 100% scholarship. |
-| `Oct 2026` | **TEKNOFEST** · NSosyal İnovasyon Yarışması | 3rd Place with Team Chevir (Top-3 most-viewed at Baku ID 2026). |
+| `2026‑now` | **HAL Team Lead & Systems Engineer** · AzerOS | Leading hardware abstraction, driver integration, and embedded interfaces across a 30+ engineer Debian-based OS effort. |
+| `2026‑now` | **Machine Learning Engineer** · [Chevir](https://chevirapp.com) | Built the signer-independent PyTorch-to-ONNX Web AzSL pipeline (43.9 GB AzSLD, 756-word continuous, 0.927 F1 / 0.105 WER) and 3,173-sign two-bone IK VRM avatar. |
+| `Nov 2026` | **Holberton School Azerbaijan** · ML Specialization | High Honour Diploma (99%), ID 12711; first Qarabağ University recipient on a 100% scholarship. |
+| `Oct 2026` | **TEKNOFEST** · NSosyal İnovasyon Yarışması | 3rd Place with Team Chevir (Top-3 most-viewed at Baku ID 2026). |
 | `2026` | **Holberton Kaggle ML3 Series** | 1st (1/18) HLBN Plants (`0.9565` private / `0.9947` public F1, 5-fold EfficientNetV2-S + 3×TTA); 1st HLBT Housing (stacked GBDT/linear); Top 2 / 46 HLBT TED (`0.03570` MSLE, LightGBM/TabPFN). |
-| `May 2026` | **Turkic World UAV Competition** | 3rd Place at Gebze Technical University (Organization of Turkic States). |
-| `Dec 2025` | **ICPC Northern Eurasia Finals** | Honorable Mention with Team QU 1 (Qarabağ University). |
-| `Jun–Sep 2025` | **WRO Future Engineers & Technoxian 15 kg** | 3rd Place at both VIII Republic Robot Olympiad ([NEDrobotics](https://github.com/NEDrobotics/WRO2025-NED)) and Technoxian BotsCombat 15 kg. |
+| `May 2026` | **Turkic World UAV Competition** | 3rd Place at Gebze Technical University (Organization of Turkic States). |
+| `Dec 2025` | **ICPC Northern Eurasia Finals** | Honorable Mention with Team QU 1 (Qarabağ University). |
+| `Jun–Sep 2025` | **WRO Future Engineers & Technoxian 15 kg** | 3rd Place at both VIII Republic Robot Olympiad ([NEDrobotics](https://github.com/NEDrobotics/WRO2025-NED)) and Technoxian BotsCombat 15 kg. |
 
 <details>
 <summary><strong>Publications &amp; earlier awards (2018–2025)</strong></summary>
