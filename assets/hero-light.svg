@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 318" width="880" height="318" role="img" aria-label="Elnur Mammadov — Computer Engineering: AI, Autonomy and Systems">
+  <defs>
+    <pattern id="grid-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#EBE6D9" stroke-width="1" />
+    </pattern>
+    <radialGradient id="glow-light" cx="18%" cy="32%" r="62%">
+      <stop offset="0%" stop-color="#B54A1D" stop-opacity="0.08" />
+      <stop offset="55%" stop-color="#B54A1D" stop-opacity="0.01" />
+      <stop offset="100%" stop-color="#F7F5EF" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="ruleGrad-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B54A1D" stop-opacity="0.95" />
+      <stop offset="38%" stop-color="#CF5D2B" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#DED9CA" stop-opacity="0.2" />
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .serif { font-family: Georgia, 'Palatino Linotype', 'Times New Roman', serif; }
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      .hud { font-size: 10px; fill: #6B6F78; letter-spacing: 1.5px; font-weight: 600; }
+      .name-main { font-size: 40px; font-weight: 700; fill: #0C0E12; letter-spacing: -0.9px; }
+      .name-accent { font-size: 42px; font-style: italic; font-weight: 400; fill: #B54A1D; letter-spacing: -0.4px; }
+      .role { font-size: 12.2px; fill: #3A3E48; letter-spacing: 0.1px; }
+      .coord-k { font-size: 8.6px; fill: #6B6F78; letter-spacing: 1.2px; font-weight: 600; }
+      .coord-v { font-size: 10.5px; fill: #0C0E12; font-weight: 600; }
+      .node-box { fill: #FCFBF7; stroke: #D9D4C5; stroke-width: 1.2; }
+      .node-id { font-size: 9px; fill: #B54A1D; letter-spacing: 1.1px; font-weight: 700; }
+      .node-title { font-size: 12px; fill: #0C0E12; font-weight: 700; }
+      .node-sub { font-size: 9.8px; fill: #6B6F78; }
+      .kpi-val { font-size: 16px; font-weight: 700; fill: #0C0E12; }
+      .kpi-lbl { font-size: 9.2px; fill: #6B6F78; letter-spacing: 0.4px; }
+
+      @keyframes busFlow {
+        0% { stroke-dashoffset: 840; }
+        100% { stroke-dashoffset: 0; }
+      }
+      .signal-bus {
+        stroke: #B54A1D;
+        stroke-width: 2;
+        stroke-dasharray: 84 756;
+        animation: busFlow 5.2s linear infinite;
+      }
+      @keyframes nodeGlow {
+        0%, 100% { stroke: #D9D4C5; fill: #FCFBF7; }
+        10%, 26% { stroke: #B54A1D; fill: #FFFFFF; }
+      }
+      @keyframes ledPulse {
+        0%, 100% { fill: #CFC9B8; }
+        10%, 26% { fill: #B54A1D; }
+      }
+      .n1 { animation: nodeGlow 5.2s infinite 0.0s; }
+      .n2 { animation: nodeGlow 5.2s infinite 1.25s; }
+      .n3 { animation: nodeGlow 5.2s infinite 2.5s; }
+      .n4 { animation: nodeGlow 5.2s infinite 3.75s; }
+      .l1 { animation: ledPulse 5.2s infinite 0.0s; }
+      .l2 { animation: ledPulse 5.2s infinite 1.25s; }
+      .l3 { animation: ledPulse 5.2s infinite 2.5s; }
+      .l4 { animation: ledPulse 5.2s infinite 3.75s; }
+
+      @keyframes beacon {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.3; }
+      }
+      .beacon { fill: #B54A1D; animation: beacon 2.4s ease-in-out infinite; }
+
+      @keyframes waveDrift {
+        0% { stroke-dashoffset: 0; }
+        100% { stroke-dashoffset: -120; }
+      }
+      .wave {
+        fill: none;
+        stroke: #B54A1D;
+        stroke-width: 1.1;
+        stroke-opacity: 0.35;
+        stroke-dasharray: 5 5;
+        animation: waveDrift 7s linear infinite;
+      }
+    </style>
+  </defs>
+
+  <!-- Outer Canvas & Architectural Grid -->
+  <rect x="1" y="1" width="878" height="316" rx="10" fill="#F7F5EF" stroke="#D9D4C5" stroke-width="1.4" />
+  <rect x="2" y="2" width="876" height="314" rx="9" fill="url(#grid-light)" />
+  <rect x="2" y="2" width="876" height="314" rx="9" fill="url(#glow-light)" />
+
+  <!-- Corner Precision Registration Brackets -->
+  <path d="M 14 26 L 14 14 L 26 14" fill="none" stroke="#0C0E12" stroke-width="1.5" />
+  <path d="M 854 14 L 866 14 L 866 26" fill="none" stroke="#ABA494" stroke-width="1.3" />
+  <path d="M 14 292 L 14 304 L 26 304" fill="none" stroke="#ABA494" stroke-width="1.3" />
+  <path d="M 854 304 L 866 304 L 866 292" fill="none" stroke="#0C0E12" stroke-width="1.5" />
+
+  <!-- Top Telemetry Header Strip -->
+  <circle cx="36" cy="30" r="3.6" class="beacon" />
+  <circle cx="36" cy="30" r="7" fill="none" stroke="#B54A1D" stroke-width="1" stroke-opacity="0.38" />
+  <text x="51" y="34" class="mono hud">PROFILE // EM-2026 &#160;&#183;&#160; AI, AUTONOMY &amp; SYSTEMS</text>
+  <text x="846" y="34" text-anchor="end" class="mono hud">BAKU / KHANKENDI &#183; AZERBAIJAN</text>
+
+  <!-- Accent Divider -->
+  <line x1="28" y1="47" x2="852" y2="47" stroke="#DED9CA" stroke-width="1" />
+  <line x1="28" y1="47" x2="290" y2="47" stroke="url(#ruleGrad-light)" stroke-width="2" />
+
+  <!-- Editorial Identity Lockup -->
+  <text x="30" y="99" class="sans name-main">Elnur <tspan class="serif name-accent">M&#601;mm&#601;dov</tspan></text>
+  <text x="32" y="125" class="mono role">
+    <tspan fill="#B54A1D" font-weight="700">&gt;</tspan> HAL Lead @ AzerOS &#183; ML Engineer @ Chevir &#183; Computer Engineering
+  </text>
+
+  <!-- Right Spec Coordinate Block -->
+  <g transform="translate(612, 62)">
+    <rect x="0" y="0" width="240" height="72" rx="6" fill="#FCFBF7" stroke="#D9D4C5" stroke-width="1.1" />
+    <line x1="0" y1="24" x2="240" y2="24" stroke="#DED9CA" stroke-width="1" />
+    <text x="12" y="16" class="mono coord-k">SYSTEM_SPEC</text>
+    <text x="228" y="16" text-anchor="end" class="mono" font-size="9" fill="#B54A1D" font-weight="700">HW &#8596; KERNEL &#8596; AI</text>
+    <text x="12" y="43" class="mono coord-k">CORE STACK</text>
+    <text x="228" y="43" text-anchor="end" class="mono coord-v">Rust &#183; C/C++ &#183; Python</text>
+    <text x="12" y="61" class="mono coord-k">ACADEMICS</text>
+    <text x="228" y="61" text-anchor="end" class="mono coord-v">QU 97.40 &#183; Holberton 99%</text>
+  </g>
+
+  <!-- 4-Stage Pipeline Signal Bus -->
+  <line x1="42" y1="186" x2="838" y2="186" stroke="#D9D4C5" stroke-width="2" />
+  <line x1="42" y1="186" x2="838" y2="186" class="signal-bus" />
+
+  <!-- Stage 01 -->
+  <g transform="translate(28, 150)">
+    <rect x="0" y="0" width="192" height="70" rx="6" class="node-box n1" />
+    <circle cx="177" cy="15" r="3" fill="#CFC9B8" class="l1" />
+    <text x="14" y="19" class="mono node-id">01 // PHYSICAL</text>
+    <text x="14" y="39" class="sans node-title">Hardware &amp; Robotics</text>
+    <text x="14" y="56" class="mono node-sub">UAV &#183; PID &#183; Sensors &#183; CAD</text>
+  </g>
+  <path d="M 225 182 L 231 186 L 225 190" fill="none" stroke="#6B6F78" stroke-width="1.3" />
+
+  <!-- Stage 02 -->
+  <g transform="translate(238, 150)">
+    <rect x="0" y="0" width="192" height="70" rx="6" class="node-box n2" />
+    <circle cx="177" cy="15" r="3" fill="#CFC9B8" class="l2" />
+    <text x="14" y="19" class="mono node-id">02 // LOW-LEVEL</text>
+    <text x="14" y="39" class="sans node-title">Systems &amp; HAL</text>
+    <text x="14" y="56" class="mono node-sub">Rust &#183; C/C++ &#183; Win32 &#183; EC</text>
+  </g>
+  <path d="M 435 182 L 441 186 L 435 190" fill="none" stroke="#6B6F78" stroke-width="1.3" />
+
+  <!-- Stage 03 -->
+  <g transform="translate(448, 150)">
+    <rect x="0" y="0" width="192" height="70" rx="6" class="node-box n3" />
+    <circle cx="177" cy="15" r="3" fill="#CFC9B8" class="l3" />
+    <text x="14" y="19" class="mono node-id">03 // INTELLIGENCE</text>
+    <text x="14" y="39" class="sans node-title">ML &amp; Edge Inference</text>
+    <text x="14" y="56" class="mono node-sub">PyTorch &#183; ONNX &#183; Vision</text>
+  </g>
+  <path d="M 645 182 L 651 186 L 645 190" fill="none" stroke="#6B6F78" stroke-width="1.3" />
+
+  <!-- Stage 04 -->
+  <g transform="translate(658, 150)">
+    <rect x="0" y="0" width="194" height="70" rx="6" class="node-box n4" />
+    <circle cx="179" cy="15" r="3" fill="#CFC9B8" class="l4" />
+    <text x="14" y="19" class="mono node-id">04 // ALGORITHMS</text>
+    <text x="14" y="39" class="sans node-title">Core CS &amp; Control</text>
+    <text x="14" y="56" class="mono node-sub">ICPC NEF &#183; Search &#183; OS</text>
+  </g>
+
+  <!-- Subtle Oscilloscope Waveform -->
+  <path d="M 28 234 Q 78 228, 128 234 T 228 234 T 328 231 T 428 236 T 528 232 T 628 235 T 728 232 T 852 234" class="wave" />
+
+  <!-- Bottom Editorial KPI Spec Strip -->
+  <line x1="28" y1="246" x2="852" y2="246" stroke="#DED9CA" stroke-width="1" />
+
+  <g transform="translate(28, 256)">
+    <text x="0" y="18" class="serif kpi-val">3rd <tspan class="mono" font-size="11" fill="#B54A1D">PLACE</tspan></text>
+    <text x="0" y="34" class="mono kpi-lbl">TEKNOFEST '26 &#183; WRO &#183; UAV</text>
+  </g>
+  <line x1="234" y1="255" x2="234" y2="294" stroke="#DED9CA" stroke-width="1" />
+
+  <g transform="translate(250, 256)">
+    <text x="0" y="18" class="serif kpi-val">1st <tspan class="mono" font-size="11" fill="#B54A1D">&#215;2</tspan></text>
+    <text x="0" y="34" class="mono kpi-lbl">Kaggle ML3 &#183; Top-2 / 46 TED</text>
+  </g>
+  <line x1="454" y1="255" x2="454" y2="294" stroke="#DED9CA" stroke-width="1" />
+
+  <g transform="translate(470, 256)">
+    <text x="0" y="18" class="serif kpi-val">99<tspan fill="#B54A1D">%</tspan></text>
+    <text x="0" y="34" class="mono kpi-lbl">Holberton ML &#183; High Honour</text>
+  </g>
+  <line x1="664" y1="255" x2="664" y2="294" stroke="#DED9CA" stroke-width="1" />
+
+  <g transform="translate(680, 256)">
+    <text x="0" y="18" class="serif kpi-val">97.40<tspan class="mono" font-size="10.5" fill="#6B6F78"> / 100</tspan></text>
+    <text x="0" y="34" class="mono kpi-lbl">Qaraba&#287; Univ &#183; ICPC NEF</text>
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 154" width="430" height="154" role="img" aria-label="chevir-app-vers-1.0 — Real-time Azerbaijani Sign Language recognition and 3D VRM">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    </style>
+  </defs>
+
+  <!-- Card Frame -->
+  <rect x="0.75" y="0.75" width="428.5" height="152.5" rx="8" fill="#151C27" stroke="#252E3D" stroke-width="1.2" />
+  <!-- Subtle Top Terracotta Registration Bar -->
+  <rect x="16" y="0.75" width="44" height="2" rx="1" fill="#D96230" />
+
+  <!-- Top Row: Index + Badge -->
+  <text x="16" y="25" class="mono" font-size="9.2" font-weight="700" fill="#D96230" letter-spacing="1.0">01 // ML &amp; EDGE INFERENCE</text>
+  <rect x="275" y="12" width="139" height="19" rx="4" fill="#261712" stroke="#6B3019" stroke-width="1" />
+  <text x="344.5" y="24.5" text-anchor="middle" class="mono" font-size="9.2" font-weight="600" fill="#D96230">TEKNOFEST &#x27;26 · 3rd</text>
+
+  <!-- Repository Title -->
+  <text x="16" y="54" class="sans" font-size="16" font-weight="700" fill="#F0F6FC" letter-spacing="-0.2">chevir-app-vers-1.0</text>
+  <text x="414" y="53" text-anchor="end" class="mono" font-size="13" font-weight="700" fill="#D96230">&#8599;</text>
+
+  <!-- Engineering Description -->
+  <text x="16" y="78" class="sans" font-size="11.6" fill="#B6C0CE">Real-time Azerbaijani Sign Language recognition and 3D VRM</text>
+  <text x="16" y="96" class="sans" font-size="11.6" fill="#B6C0CE">avatar synthesis running zero-server in browser via ONNX Web.</text>
+
+  <!-- Bottom Divider & Metadata -->
+  <line x1="16" y1="115" x2="414" y2="115" stroke="#212836" stroke-width="1" />
+  <circle cx="21" cy="133" r="4" fill="#E67E4F" />
+  <text x="31" y="136.5" class="mono" font-size="10" font-weight="700" fill="#F0F6FC">PyTorch / ONNX</text>
+  <text x="414" y="136.5" text-anchor="end" class="mono" font-size="9.8" fill="#7D8796">0.927 F1 · 1.7M params · 3,173 signs</text>
+</svg>

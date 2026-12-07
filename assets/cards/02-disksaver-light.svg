@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 154" width="430" height="154" role="img" aria-label="disksaver — Windows NTFS disk analyzer, TOCTOU-safe cleaner, and">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    </style>
+  </defs>
+
+  <!-- Card Frame -->
+  <rect x="0.75" y="0.75" width="428.5" height="152.5" rx="8" fill="#FCFBF7" stroke="#D9D4C5" stroke-width="1.2" />
+  <!-- Subtle Top Terracotta Registration Bar -->
+  <rect x="16" y="0.75" width="44" height="2" rx="1" fill="#B54A1D" />
+
+  <!-- Top Row: Index + Badge -->
+  <text x="16" y="25" class="mono" font-size="9.2" font-weight="700" fill="#B54A1D" letter-spacing="1.0">02 // STORAGE &amp; GUI</text>
+  <rect x="275" y="12" width="139" height="19" rx="4" fill="#F3F0E7" stroke="#D9D4C5" stroke-width="1" />
+  <text x="344.5" y="24.5" text-anchor="middle" class="mono" font-size="9.2" font-weight="600" fill="#6B6F78">v0.1.0 · Apache-2.0</text>
+
+  <!-- Repository Title -->
+  <text x="16" y="54" class="sans" font-size="16" font-weight="700" fill="#0C0E12" letter-spacing="-0.2">disksaver</text>
+  <text x="414" y="53" text-anchor="end" class="mono" font-size="13" font-weight="700" fill="#B54A1D">&#8599;</text>
+
+  <!-- Engineering Description -->
+  <text x="16" y="78" class="sans" font-size="11.6" fill="#3A3E48">Windows NTFS disk analyzer, TOCTOU-safe cleaner, and</text>
+  <text x="16" y="96" class="sans" font-size="11.6" fill="#3A3E48">GPU-accelerated egui/wgpu desktop GUI with tray monitor.</text>
+
+  <!-- Bottom Divider & Metadata -->
+  <line x1="16" y1="115" x2="414" y2="115" stroke="#DED9CA" stroke-width="1" />
+  <circle cx="21" cy="133" r="4" fill="#A84A24" />
+  <text x="31" y="136.5" class="mono" font-size="10" font-weight="700" fill="#0C0E12">Rust</text>
+  <text x="414" y="136.5" text-anchor="end" class="mono" font-size="9.8" fill="#6B6F78">~464k files/s ($MFT) · &lt; 20 MiB tray</text>
+</svg>
